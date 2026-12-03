@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath,
   trailingSlash: true,
+  // lets phones on the same Wi-Fi load the dev server (npm run dev)
+  allowedDevOrigins: ["192.168.*.*", "10.*.*.*"],
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
   images: {
     // static hosting has no image server: images are already optimised WebP (scripts/prepare-assets.py)

@@ -5,3 +5,6 @@ out
 next-env.d.ts
 .env*.local
 .screens
+
+# client source material (kept locally, not published)
+reference/

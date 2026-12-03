@@ -3,10 +3,10 @@
 Everything below is a placeholder until Kridha Sringar confirms it. **Nothing here has been invented on the live site.** Empty contact fields are simply hidden.
 
 ## Contact and business (`src/data/site.ts`)
-- [ ] **WhatsApp number** (`whatsappNumber`, e.g. `919876543210`). Until it is set, every WhatsApp button opens WhatsApp and lets the buyer choose the chat.
+- [x] **WhatsApp number** (`whatsappNumber`): set to +91 83769 79364. Every WhatsApp button opens a chat with this number.
 - [ ] **Email** (`email`): shown in the footer once set.
 - [ ] **City / address** (`city`): shown in the footer once set; also add it to the JSON-LD in `src/app/page.tsx`.
-- [ ] **Final domain** (`url`, currently `https://kridhasringar.in`): used for OpenGraph, JSON-LD and shared links.
+- [ ] **Final domain** (`url`, currently `https://kirath25.github.io/kridhasringar`): used for OpenGraph, JSON-LD and shared links.
 - [ ] **Original logo file**: the SVG in `src/components/ui/Logo.tsx` is recreated from the business card.
 
 ## Products and prices (`src/data/products.ts`, `src/data/content.ts`, `src/data/utsav.ts`)

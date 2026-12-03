@@ -11,7 +11,7 @@ export const site = {
     url: "https://www.instagram.com/kridhasringar1107",
   },
   /** International format without "+" or spaces, e.g. "919876543210". TODO: CLIENT_PHONE */
-  whatsappNumber: "",
+  whatsappNumber: "918376979364",
   email: "", // TODO: CLIENT_EMAIL
   city: "", // TODO: CLIENT_CITY
 
